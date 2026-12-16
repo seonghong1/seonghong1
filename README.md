@@ -36,7 +36,7 @@
   <img src="assets/gaeyeonsi-battle.jpg" width="32%" alt="여러 명이 같은 에피소드로 겨루는 대결 방"/>
 </p>
 
-최근 30일 플레이 **2,273회**
+누적 플레이 **2,400회 이상**
 
 Kotlin · Spring Boot · PostgreSQL · React · Capacitor · k3s · Terraform · AWS · Cloudflare
 
