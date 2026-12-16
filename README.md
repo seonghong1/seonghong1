@@ -12,7 +12,7 @@
 | **Database** | <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/> <img src="https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/> |
 | **Infra · DevOps** | <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/> <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes"/> <img src="https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform"/> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/> <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare"/> <img src="https://img.shields.io/badge/Datadog-632CA6?style=for-the-badge&logo=datadog&logoColor=white" alt="Datadog"/> |
 | **Frontend · App** | <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React"/> <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="Vue.js"/> <img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="Swift"/> <img src="https://img.shields.io/badge/Android-34A853?style=for-the-badge&logo=android&logoColor=white" alt="Android"/> <img src="https://img.shields.io/badge/Capacitor-119EFF?style=for-the-badge&logo=capacitor&logoColor=white" alt="Capacitor"/> |
-| **AI** | <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code"/> <img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI API"/> |
+| **Tools** | <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code"/> <img src="https://img.shields.io/badge/Orca-1F2937?style=for-the-badge" alt="Orca"/> <img src="https://img.shields.io/badge/ego_lite-4B5563?style=for-the-badge" alt="ego lite"/> <img src="https://img.shields.io/badge/DataGrip-000000?style=for-the-badge&logo=datagrip&logoColor=white" alt="DataGrip"/> <img src="https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white" alt="Xcode"/> <img src="https://img.shields.io/badge/Tailscale-242424?style=for-the-badge&logo=tailscale&logoColor=white" alt="Tailscale"/> <img src="https://img.shields.io/badge/Caffeine_(macOS)-6F4E37?style=for-the-badge" alt="Caffeine (macOS)"/> |
 
 <br/>
 
@@ -88,7 +88,7 @@ Claude Code와 함께 개발합니다. 결정은 버린 안과 받아들인 대�
 
 - Kubernetes로 서비스 운영하기: 개연시를 k3s에 올려 배포, 장애 대응, 리소스 관리를 직접 해 보고 있습니다.
 - AI가 만든 결과 검증하기: 개연시 퀴즈는 정답을 모르는 다른 에이전트가 먼저 풀어 보게 합니다. 이렇게 1,705문제를 검토해 애매한 문장과 틀린 해설 등 81건을 찾아 고쳤습니다.
-- 서비스 보안: 런타임과 서버 취약점 소식을 찾아보고, 운영 중인 서버에 영향이 있는지 직접 확인합니다.
+- 서비스 보안: 개연시 서버는 인바운드 포트를 모두 닫고 Cloudflare Tunnel로만 요청을 받습니다. 런타임과 서버 취약점이 공개되면 영향이 있는지 직접 확인합니다.
 
 <br/>
 
